@@ -39,13 +39,15 @@ It will also create the required NAT Gateways (in separate public_nat subnets) a
 
 ### Requirements
 
-No requirements.
+| Name | Version |
+|------|---------|
+| <a name="requirement_aws"></a> [aws](#requirement_aws) | ~> 6.0, <= 6.75.0 |
 
 ### Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider_aws) | n/a |
+| <a name="provider_aws"></a> [aws](#provider_aws) | ~> 6.0, <= 6.75.0 |
 
 ### Modules
 
@@ -142,14 +144,16 @@ It also creates the routing between the two VPCs if the route tables are provide
 
 ### Requirements
 
-No requirements.
+| Name | Version |
+|------|---------|
+| <a name="requirement_aws"></a> [aws](#requirement_aws) | ~> 6.0, <= 6.75.0 |
 
 ### Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws.source"></a> [aws.source](#provider_aws.source) | n/a |
-| <a name="provider_aws.target"></a> [aws.target](#provider_aws.target) | n/a |
+| <a name="provider_aws.source"></a> [aws.source](#provider_aws.source) | ~> 6.0, <= 6.75.0 |
+| <a name="provider_aws.target"></a> [aws.target](#provider_aws.target) | ~> 6.0, <= 6.75.0 |
 
 ### Modules
 
